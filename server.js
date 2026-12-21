@@ -10,7 +10,7 @@ if (!process.env.MONGO_URI) { console.error("MONGO_URI missing"); process.exit(1
 
 const allowedOrigins = [
   "https://research-surveys-kenya.vercel.app",
-  "https://surveyback-i1co.onrender.com",
+  "https://surveyback-jnes.onrender.com",
   "http://localhost:3000",
   "http://127.0.0.1:5500",
   "http://localhost:5500",
